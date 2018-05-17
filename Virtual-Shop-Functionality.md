@@ -16,3 +16,9 @@
     -   Displays the details of the created virtual shop like Virtual Shop Id, Virtual Shop Name, and Status.
 
         -   Delete : Removes the created virtual shop
+
+-   Notes :
+
+    -   When the user uploads the data using uploader one virtual shop id is generated and it will be selected here as a supplier . Now the user selects the products from the newly created supplier and creates a new virtual shop id
+    -   Now user updates the data from the uploader and that change of data will be reflected in the main supplier and not in the new virtual shop id generated previously through virtual shop
+    -   If he wants the updated data , he can create a new virtual shop id by selecting the newly updated data
